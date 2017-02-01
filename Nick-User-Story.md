@@ -1,9 +1,15 @@
 User Story - Nick Wong
 
-Card: As a developer, I want BattleShipModel, so that I will be able to "accept an HTTP request and deseralize it into an actual Java object" (copied straight from skeleton code, i'll make up a 'value' later)
+*** Card
+* As a developer, I want to be able to receive a JSON object and convert it to a Java object that I can manipulate
 
-Conversation: This function will continuously update the entire BattleShipModel, whenever something has been changed in the game itself" (just testing, but i think this is pretty much what it does rigt?)
 
-Confirmation: To test this, any function can be used to see if the model itself is updated correctly
+*** Conversation
+* The state of the game is a JSON object received from a fetch request 
+* The JSON object will be converted to a Java object to be used later
+
+*** Confirmation
+* If there is no response from the fetch request, a warning will be displayed
+* If the JSON object has not been converted, no other functions will be able to function
 
 
