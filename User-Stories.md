@@ -61,11 +61,13 @@ User Story - Nick Wong
 Card
 
 As a developer, I want to be able to receive a JSON object and convert it to a Java object that I can manipulate
+
 Conversation
 
 The state of the game is a JSON object received from a fetch request
-The JSON object will be converted to a Java object to be used later
+The JSON object will be converted to a Java object and returned to be used later
+
 Confirmation
 
 If there is no response from the fetch request, a warning will be displayed
-If the JSON object has not been converted, no other functions will be able to function
+If the JSON object has not been converted, initially the rest of the functions will not have a the necessary object to work properly. If the JSON object converts only the first time and not after subsequent requests, then the Model used throughout other functions will not be updated properly.
