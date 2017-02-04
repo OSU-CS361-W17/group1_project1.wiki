@@ -9,3 +9,4 @@ As a user, I want a way to keep track of ship movement and my score
 ### Confirmation
 * If server doesn't respond, a warning will be displayed
 * If object does not match up, placing ships won't work
+* Changed html to subtlety color enemy ships in the enemies game board, so if the ships are displayed correctly, the model successfully loaded the correct contents
