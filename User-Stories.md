@@ -69,5 +69,5 @@ The JSON object will be converted to a Java object and returned to be used later
 
 Confirmation
 
-If there is no response from the fetch request, a warning will be displayed
+If there is no response from the fetch request, a warning will be displayed.
 If the JSON object has not been converted, initially the rest of the functions will not have a the necessary object to work properly. If the JSON object converts only the first time and not after subsequent requests, then the Model used throughout other functions will not be updated properly.
